@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+h1, h2, h3 {
+    color: #19192f;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+li {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+#cityImage {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+}
+
+.image-buttons {
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333366;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #555599;
+}
+
+button:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
+
+
+.changed {
+    background-color: #54e611;
+    color: rgb(255, 215, 18);
+    padding: 8px;
+    border-radius: 5px;
+}
+
+
+/* Галерея товарів */
+
+.goods-container {
+    margin-top: 50px;
+}
+
+.goods-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.goods-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.goods-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+.goods-card:hover {
+    transform: translateY(-5px);
+}
+
+.goods-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.goods-card h3 {
+    margin-top: 15px;
+    font-size: 19px;
+}
+
+.goods-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333366;
+}
+
+@media (max-width: 768px) {
+    .goods-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .goods-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
